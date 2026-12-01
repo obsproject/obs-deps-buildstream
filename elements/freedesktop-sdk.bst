@@ -10,7 +10,7 @@ sources:
   # - Check out elements conf and enviroments if there is something that could be ported
   track: freedesktop-sdk-26.08*
   ref-format: git-describe
-  ref: freedesktop-sdk-26.08.4-0-g114ae909ec9881958bd507c8b4414aa33f758d2b
+  ref: freedesktop-sdk-26.08.5-0-g0687f326122e0389527917335a88d2098530135c
 
 config:
   options:
